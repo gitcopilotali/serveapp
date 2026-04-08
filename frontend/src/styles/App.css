@@ -1,0 +1,39 @@
+/* App Styles */
+.dashboard {
+  padding: 20px;
+}
+
+.services-status {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.service-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.system-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.system-info p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stat-item p {
+  margin: 0;
+  font-size: 14px;
+}
